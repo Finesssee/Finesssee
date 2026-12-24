@@ -14,11 +14,13 @@ Agentic Engineer — building tools that solve my own problems, then sharing the
 
 ## 🚀 Active Projects
 
-📋 **[linear-cli](https://github.com/Finesssee/linear-cli)** - Powerful CLI for Linear.app project management
+📊 **[Win-CodexBar](https://github.com/nesszer/Win-CodexBar)** - Windows tray app that shows your AI coding tool usage and quotas *(forked from [CodexBar](https://github.com/steipete/CodexBar))*
+
+⚔️ **[PixFray](https://github.com/nesszer/pixfray)** - Pixel fighters for Twitch chat: viewers duel each other live on your stream overlay · [pixfray.xyz](https://pixfray.xyz)
+
+📋 **[linear-cli](https://github.com/nesszer/linear-cli)** - Powerful CLI for Linear.app project management
 
 🔌 **[ProxyPilot](https://github.com/Finesssee/ProxyPilot)** - Windows-native proxy for AI coding tools *(forked from [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI))*
-
-📊 **[Win-CodexBar](https://github.com/Finesssee/Win-CodexBar)** - OpenAI/Claude usage stats for Windows *(forked from [CodexBar](https://github.com/steipete/CodexBar))*
 
 ---
 

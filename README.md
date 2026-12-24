@@ -1,4 +1,4 @@
-<img src="assets/notepad.svg" alt="A Notepad file of crossed-out plans, then a popup: Change the plan again? Yes, or Also yes" width="100%" />
+<img src="https://profile.nesszerra.xyz/header.svg" alt="An animated header about changing my mind. The picture changes every day." width="100%" />
 
 # Hey, I'm Ness 👋
 

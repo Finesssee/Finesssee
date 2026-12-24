@@ -14,31 +14,13 @@ Agentic Engineer — building tools that solve my own problems, then sharing the
 
 ## 🚀 Active Projects
 
-📋 **[linear-cli](https://github.com/Finesssee/linear-cli)** - Powerful CLI for Linear.app project management
+📊 **[Win-CodexBar](https://github.com/nesszer/Win-CodexBar)** - Windows tray app that shows your AI coding tool usage and quotas *(forked from [CodexBar](https://github.com/steipete/CodexBar))*
+
+⚔️ **[PixFray](https://github.com/nesszer/pixfray)** - Pixel fighters for Twitch chat: viewers duel each other live on your stream overlay · [pixfray.xyz](https://pixfray.xyz)
+
+📋 **[linear-cli](https://github.com/nesszer/linear-cli)** - Powerful CLI for Linear.app project management
 
 🔌 **[ProxyPilot](https://github.com/Finesssee/ProxyPilot)** - Windows-native proxy for AI coding tools *(forked from [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI))*
-
-📊 **[Win-CodexBar](https://github.com/Finesssee/Win-CodexBar)** - OpenAI/Claude usage stats for Windows *(forked from [CodexBar](https://github.com/steipete/CodexBar))*
-
----
-
-## 📦 Archive (still maintaining but less active)
-
-🧠 **[pi-extension-morph-compaction](https://github.com/Finesssee/pi-extension-morph-compaction)** - Morph-first session compaction extension for Pi
-
-🔑 **[pi-cursor-auth](https://github.com/Finesssee/pi-cursor-auth)** - Cursor API integration — OAuth auth, model discovery, and OpenAI-compatible proxy
-
-🔍 **[exa-cli](https://github.com/Finesssee/exa-cli)** - AI-powered web search and content extraction from the command line via Exa API
-
-🧲 **[memory-search](https://github.com/Finesssee/memory-search)** - Hybrid BM25 + vector search CLI for personal knowledge bases
-
-🚦 **[tdops](https://github.com/Finesssee/tdops)** - Tailscale + DigitalOcean droplet ops CLI
-
-🎵 **[osu-sync](https://github.com/Finesssee/osu-sync)** - Rust TUI for syncing beatmaps between osu! versions
-
-🎮 **[Terra](https://github.com/Finesssee/Terra)** - Cursor for Terraria *(forked from [Steve](https://github.com/YuvDwi/Steve), adapted for Terraria)*
-
-🔥 **[Hublicate](https://github.com/Finesssee/Hublicate)** - Clone and recreate any website as a modern React app
 
 ---
 

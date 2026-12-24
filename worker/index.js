@@ -25,14 +25,16 @@ async function starCount([repo, fallback]) {
   return fallback;
 }
 
-// Character widths of GitHub's 16px font, so the picture is exactly as wide as the words.
+// GitHub shows a README at 14px on a profile page (16px on a repo page).
+const SIZE = 14;
+// Character widths at 16px, so the picture is exactly as wide as the words.
 const WIDTHS = { ".": 4.4, " ": 4.4, 1: 7.6, k: 8.6, M: 13.8, s: 8.2, t: 5.7, a: 8.8, r: 5.8 };
 
 export function starsSvg(count, dark) {
   const label = `${count} stars`;
-  const width = Math.ceil([...label].reduce((sum, c) => sum + (WIDTHS[c] ?? 9.8), 0));
+  const width = Math.ceil([...label].reduce((sum, c) => sum + (WIDTHS[c] ?? 9.8), 0) * (SIZE / 16));
   // No letter here hangs below the line, so the picture's bottom edge is the text's baseline.
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="13" role="img" aria-label="${label}"><text y="13" textLength="${width}" font-size="16" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" fill="${dark ? "#f0f6fc" : "#1f2328"}">${label}</text></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="12" role="img" aria-label="${label}"><text y="12" textLength="${width}" font-size="${SIZE}" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" fill="${dark ? "#f0f6fc" : "#1f2328"}">${label}</text></svg>`;
 }
 
 export function pageFor(ms) {

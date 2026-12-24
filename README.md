@@ -24,26 +24,6 @@ Agentic Engineer — building tools that solve my own problems, then sharing the
 
 ---
 
-## 📦 Archive (still maintaining but less active)
-
-🧠 **[pi-extension-morph-compaction](https://github.com/Finesssee/pi-extension-morph-compaction)** - Morph-first session compaction extension for Pi
-
-🔑 **[pi-cursor-auth](https://github.com/Finesssee/pi-cursor-auth)** - Cursor API integration — OAuth auth, model discovery, and OpenAI-compatible proxy
-
-🔍 **[exa-cli](https://github.com/Finesssee/exa-cli)** - AI-powered web search and content extraction from the command line via Exa API
-
-🧲 **[memory-search](https://github.com/Finesssee/memory-search)** - Hybrid BM25 + vector search CLI for personal knowledge bases
-
-🚦 **[tdops](https://github.com/Finesssee/tdops)** - Tailscale + DigitalOcean droplet ops CLI
-
-🎵 **[osu-sync](https://github.com/Finesssee/osu-sync)** - Rust TUI for syncing beatmaps between osu! versions
-
-🎮 **[Terra](https://github.com/Finesssee/Terra)** - Cursor for Terraria *(forked from [Steve](https://github.com/YuvDwi/Steve), adapted for Terraria)*
-
-🔥 **[Hublicate](https://github.com/Finesssee/Hublicate)** - Clone and recreate any website as a modern React app
-
----
-
 ## 🎯 Philosophy
 
 > "Saying and doing are two different things." — @steipete

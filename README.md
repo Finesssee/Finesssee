@@ -1,6 +1,8 @@
+<img src="assets/notepad.svg" alt="A Notepad file of crossed-out plans, then a popup: Change the plan again? Yes, or Also yes" width="100%" />
+
 # Hey, I'm Ness 👋
 
-Agentic Engineer — building tools that solve my own problems, then sharing them with the world.
+I'm a ~~planner~~ ~~perfectionist~~ builder. Something annoys me, I make a tool for it, I change my mind five times, and then you get to use it.
 
 ![Rust](https://img.shields.io/badge/-Rust-DEA584?style=flat-square&logo=rust&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -10,30 +12,26 @@ Agentic Engineer — building tools that solve my own problems, then sharing the
 ![macOS](https://img.shields.io/badge/-macOS-000000?style=flat-square&logo=apple&logoColor=white)
 ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
----
+## 🚀 What survived
 
-## 🚀 Active Projects
+📊 **[Win-CodexBar](https://github.com/nesszer/Win-CodexBar)** (1.2k+ stars) - ~~Hit the limit mid-task~~ See it coming, right in the Windows tray *(forked from [CodexBar](https://github.com/steipete/CodexBar))*
 
-📊 **[Win-CodexBar](https://github.com/nesszer/Win-CodexBar)** - Windows tray app that shows your AI coding tool usage and quotas *(forked from [CodexBar](https://github.com/steipete/CodexBar))*
+🔌 **[ProxyPilot](https://github.com/Finesssee/ProxyPilot)** (250+ stars) - ~~Fight with proxy configs~~ Click the tray icon *(forked from [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI))*
 
-⚔️ **[PixFray](https://github.com/nesszer/pixfray)** - Pixel fighters for Twitch chat: viewers duel each other live on your stream overlay · [pixfray.xyz](https://pixfray.xyz)
+📋 **[linear-cli](https://github.com/nesszer/linear-cli)** (140+ stars) - ~~Open another browser tab~~ Stay in the terminal
 
-📋 **[linear-cli](https://github.com/nesszer/linear-cli)** - Powerful CLI for Linear.app project management
+⚔️ **[PixFray](https://pixfray.xyz)** - ~~Lurk in Twitch chat~~ Challenge someone to a duel in it
 
-🔌 **[ProxyPilot](https://github.com/Finesssee/ProxyPilot)** - Windows-native proxy for AI coding tools *(forked from [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI))*
+## ⚠️ Change the plan again?
 
----
-
-## 🎯 Philosophy
-
-> "Saying and doing are two different things." — @steipete
+> "When I work I have no sunk costs. I like changing my mind. Some people really don't like it but for me changing my mind is a thrill. It's an indication that I'm learning something."
 >
-> "Wer nicht wagt, der nicht gewinnt." — *Who doesn't dare, doesn't win.*
+> — Daniel Kahneman
 
----
+**[ Yes ]** &nbsp; **[ Also yes ]**
 
-## 💬 Kind Words
+## 💬 1 new notification
 
 <img src="compliment.png" alt="Peter Steinberger kudos" width="600" />
 
-
+<sub>This profile changes its mind every day. Come back tomorrow.</sub>

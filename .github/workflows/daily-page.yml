@@ -1,0 +1,37 @@
+name: Daily page
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+    inputs:
+      page:
+        description: Page to show until the next daily switch
+        type: choice
+        default: today
+        options: [today, notepad, diff, redpen, sticky, popups, bsod]
+
+permissions:
+  contents: write
+
+concurrency: daily-page
+
+jobs:
+  switch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Switch the page
+        env:
+          PAGE: ${{ inputs.page }}
+        run: |
+          page=$(bash scripts/pick-page.sh "$PAGE")
+          if git diff --quiet README.md; then
+            echo "Already showing $page"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Changed my mind: $page" README.md
+          git push

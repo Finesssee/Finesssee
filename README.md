@@ -14,11 +14,11 @@ I'm a ~~planner~~ ~~perfectionist~~ builder. Something annoys me, I make a tool 
 
 ## 🚀 What survived
 
-📊 **[Win-CodexBar](https://github.com/nesszer/Win-CodexBar)** ![Win-CodexBar stars](https://img.shields.io/github/stars/nesszer/Win-CodexBar?style=flat-square&label=%E2%98%85&labelColor=555&color=dfb317) - ~~Hit the limit mid-task~~ See it coming, right in the Windows tray *(forked from [CodexBar](https://github.com/steipete/CodexBar))*
+📊 **[Win-CodexBar](https://github.com/nesszer/Win-CodexBar)** (<a href="https://github.com/nesszer/Win-CodexBar/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://profile.nesszerra.xyz/stars/win-codexbar.svg?theme=dark"><img src="https://profile.nesszerra.xyz/stars/win-codexbar.svg" alt="stars"></picture></a>) - ~~Hit the limit mid-task~~ See it coming, right in the Windows tray *(forked from [CodexBar](https://github.com/steipete/CodexBar))*
 
-🔌 **[ProxyPilot](https://github.com/Finesssee/ProxyPilot)** ![ProxyPilot stars](https://img.shields.io/github/stars/Finesssee/ProxyPilot?style=flat-square&label=%E2%98%85&labelColor=555&color=dfb317) - ~~Fight with proxy configs~~ Click the tray icon *(forked from [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI))*
+🔌 **[ProxyPilot](https://github.com/Finesssee/ProxyPilot)** (<a href="https://github.com/Finesssee/ProxyPilot/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://profile.nesszerra.xyz/stars/proxypilot.svg?theme=dark"><img src="https://profile.nesszerra.xyz/stars/proxypilot.svg" alt="stars"></picture></a>) - ~~Fight with proxy configs~~ Click the tray icon *(forked from [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI))*
 
-📋 **[linear-cli](https://github.com/nesszer/linear-cli)** ![linear-cli stars](https://img.shields.io/github/stars/nesszer/linear-cli?style=flat-square&label=%E2%98%85&labelColor=555&color=dfb317) - ~~Open another browser tab~~ Stay in the terminal
+📋 **[linear-cli](https://github.com/nesszer/linear-cli)** (<a href="https://github.com/nesszer/linear-cli/stargazers"><picture><source media="(prefers-color-scheme: dark)" srcset="https://profile.nesszerra.xyz/stars/linear-cli.svg?theme=dark"><img src="https://profile.nesszerra.xyz/stars/linear-cli.svg" alt="stars"></picture></a>) - ~~Open another browser tab~~ Stay in the terminal
 
 ⚔️ **[PixFray](https://pixfray.xyz)** - ~~Lurk in Twitch chat~~ Challenge someone to a duel in it
 

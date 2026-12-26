@@ -4,7 +4,7 @@
 //   /stars/linear-cli.svg  that repo's live star count, drawn to look like README text
 //                          (?theme=dark for GitHub's dark mode)
 const PAGES = ["notepad", "diff", "redpen", "sticky", "popups", "bsod"];
-const START = 20812; // 2026-12-25 in days since 1970-01-01: the day of the first page
+const START = 20811; // 2026-12-24 in days since 1970-01-01: the day of the first page
 const DAY_STARTS_EARLY = 2 * 3600000; // 5am in Vietnam is 22:00 UTC, two hours before the UTC day
 
 // GitHub's copy of the header, which it keeps for up to an hour. The address comes from the

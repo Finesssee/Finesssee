@@ -1,4 +1,4 @@
-import { bindings, defineConfig } from "cf/config";
+import { bindings, defineConfig, triggers } from "cf/config";
 
 export default defineConfig({
 	accountId: "1f5d9146fc549e6d02c199622d6da27e",
@@ -11,6 +11,8 @@ export default defineConfig({
 		assets: {
 			runWorkerFirst: true,
 		},
+		// 22:00 UTC is 5am in Vietnam; the second run is a spare.
+		triggers: [triggers.scheduled({ schedule: "0,2 22 * * *" })],
 		domains: [
 			"profile.nesszerra.xyz",
 		],

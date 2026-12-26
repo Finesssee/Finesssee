@@ -1,10 +1,16 @@
-// Serves the profile header. The picture changes every day at 00:00 UTC.
+// Serves the profile header. The picture changes every day at 5am in Vietnam (22:00 UTC).
 //   /header.svg            today's header
 //   /header.svg?page=diff  that header
 //   /stars/linear-cli.svg  that repo's live star count, drawn to look like README text
 //                          (?theme=dark for GitHub's dark mode)
 const PAGES = ["notepad", "diff", "redpen", "sticky", "popups", "bsod"];
 const START = 20812; // 2026-12-25 in days since 1970-01-01: the day of the first page
+const DAY_STARTS_EARLY = 2 * 3600000; // 5am in Vietnam is 22:00 UTC, two hours before the UTC day
+
+// GitHub's copy of the header, which it keeps for up to an hour. The address comes from the
+// header's URL in README.md, so if that changes, copy the new one from the profile page.
+const GITHUB_COPY =
+  "https://camo.githubusercontent.com/558834a9bf60db8a346f96e6d2672ecaeefd960fd4adc46286ebbdd976bbfb2e/68747470733a2f2f70726f66696c652e6e6573737a657272612e78797a2f6865616465722e737667";
 
 // The number is what shows if the live count can't be read.
 const REPOS = {
@@ -39,10 +45,15 @@ export function starsSvg(count, dark) {
 
 export function pageFor(ms) {
   const n = PAGES.length;
-  return PAGES[(((Math.floor(ms / 86400000) - START) % n) + n) % n];
+  return PAGES[(((Math.floor((ms + DAY_STARTS_EARLY) / 86400000) - START) % n) + n) % n];
 }
 
 export default {
+  // Runs when the page changes: drops GitHub's copy so the new header shows right away.
+  async scheduled() {
+    const res = await fetch(GITHUB_COPY, { method: "PURGE" });
+    if (!res.ok) throw new Error(`GitHub kept its old copy: ${res.status}`);
+  },
   async fetch(request, env) {
     const url = new URL(request.url);
     if (url.pathname === "/") return Response.redirect("https://github.com/Finesssee", 302);
@@ -66,7 +77,7 @@ export default {
     return new Response(svg.body, {
       headers: {
         "content-type": "image/svg+xml",
-        // GitHub's image proxy keeps a copy unless told not to.
+        // Browsers must not keep yesterday's header.
         "cache-control": "no-cache, no-store, must-revalidate",
         "x-content-type-options": "nosniff",
         "x-page": page,
